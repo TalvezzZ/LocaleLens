@@ -1,0 +1,9 @@
+{
+  "source_id": "tmsf.presale_approval",
+  "dataset": "presale_approval",
+  "url": "https://tmsf.com/newhouse/transactionDynamic_presaleapproval.htm?page=1",
+  "fetched_at": "2026-12-08T07:27:12.549437+08:00",
+  "sha256": "99b2b1b90b8262802a1105485d1f3857a799e99335f95ca69a5c34ceb6eff8b2",
+  "bytes_raw": 21894,
+  "bytes_gz": 5517
+}
