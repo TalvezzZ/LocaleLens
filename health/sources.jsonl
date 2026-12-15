@@ -673,3 +673,5 @@
 {"ts": "2026-12-15T19:46:28.221014+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_district", "ok": true, "rows": 48, "error": null}
 {"ts": "2026-12-15T19:46:28.221486+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_type", "ok": true, "rows": 8, "error": null}
 {"ts": "2026-12-15T19:46:28.391195+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
+{"ts": "2026-12-16T03:10:57.933140+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "*", "ok": false, "rows": 0, "error": "fetch failed after 3 attempts: https://tmsf.com/newhouse/transactionDynamic_index.htm: curl exit 28: curl: (28) Connection timed out after 30001 milliseconds\n"}
+{"ts": "2026-12-16T03:10:58.058278+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
