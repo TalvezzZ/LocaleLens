@@ -1,0 +1,9 @@
+{
+  "source_id": "tmsf.transaction_dynamic",
+  "dataset": "transaction_dynamic",
+  "url": "https://tmsf.com/newhouse/transactionDynamic_index.htm",
+  "fetched_at": "2026-12-17T04:57:58.187366+08:00",
+  "sha256": "d60d1b663943d836e67bf285a976d5b455d9d33493ffd1cd500183f4df0c0c52",
+  "bytes_raw": 54390,
+  "bytes_gz": 8958
+}
