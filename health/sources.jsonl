@@ -847,3 +847,8 @@
 {"ts": "2026-12-20T12:31:11.549466+08:00", "source_id": "hangzhou.opendata", "dataset": "new_datasets", "ok": true, "rows": 20, "error": null}
 {"ts": "2026-12-20T12:31:11.549690+08:00", "source_id": "hangzhou.opendata", "dataset": "platform_situation", "ok": true, "rows": 7, "error": null}
 {"ts": "2026-12-20T12:31:11.722990+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
+{"ts": "2026-12-20T23:28:44.160741+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "presale", "ok": true, "rows": 8, "error": null}
+{"ts": "2026-12-20T23:28:44.161921+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "supply_by_district", "ok": true, "rows": 48, "error": null}
+{"ts": "2026-12-20T23:28:44.163057+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_district", "ok": true, "rows": 48, "error": null}
+{"ts": "2026-12-20T23:28:44.163554+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_type", "ok": true, "rows": 8, "error": null}
+{"ts": "2026-12-20T23:28:44.399354+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
