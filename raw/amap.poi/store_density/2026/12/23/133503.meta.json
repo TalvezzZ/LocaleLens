@@ -1,0 +1,9 @@
+{
+  "source_id": "amap.poi",
+  "dataset": "store_density",
+  "url": "https://restapi.amap.com/v3/place/polygon",
+  "fetched_at": "2026-12-23T13:35:03.637115+08:00",
+  "sha256": "5fb7da502d3bbc55c52edf2ada244c16e64ddbae9d6ec267825843d206256d3a",
+  "bytes_raw": 3363,
+  "bytes_gz": 680
+}
