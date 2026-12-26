@@ -1060,3 +1060,10 @@
 {"ts": "2026-12-26T13:25:04.863201+08:00", "source_id": "hangzhou.opendata", "dataset": "new_datasets", "ok": true, "rows": 20, "error": null}
 {"ts": "2026-12-26T13:25:04.863406+08:00", "source_id": "hangzhou.opendata", "dataset": "platform_situation", "ok": true, "rows": 7, "error": null}
 {"ts": "2026-12-26T13:25:05.028288+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
+{"ts": "2026-12-26T23:57:51.136084+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "presale", "ok": true, "rows": 8, "error": null}
+{"ts": "2026-12-26T23:57:51.137311+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "supply_by_district", "ok": true, "rows": 48, "error": null}
+{"ts": "2026-12-26T23:57:51.138756+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_district", "ok": true, "rows": 48, "error": null}
+{"ts": "2026-12-26T23:57:51.139243+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_type", "ok": true, "rows": 8, "error": null}
+{"ts": "2026-12-26T23:57:56.512126+08:00", "source_id": "tmsf.presale_approval", "dataset": "presale_approval", "ok": true, "rows": 10, "error": null}
+{"ts": "2026-12-26T23:57:59.796017+08:00", "source_id": "tmsf.cancel_contract", "dataset": "cancel_contract", "ok": true, "rows": 20, "error": null}
+{"ts": "2026-12-26T23:58:00.034619+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
