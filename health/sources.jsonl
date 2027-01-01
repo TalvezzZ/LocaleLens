@@ -1294,3 +1294,8 @@
 {"ts": "2027-01-02T03:43:38.602745+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
 {"ts": "2027-01-02T04:41:52.041745+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "*", "ok": false, "rows": 0, "error": "fetch failed after 3 attempts: https://tmsf.com/newhouse/transactionDynamic_index.htm: curl exit 28: curl: (28) Connection timed out after 30002 milliseconds\n"}
 {"ts": "2027-01-02T04:41:52.264682+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
+{"ts": "2027-01-02T05:14:47.860626+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "presale", "ok": true, "rows": 8, "error": null}
+{"ts": "2027-01-02T05:14:47.861430+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "supply_by_district", "ok": true, "rows": 48, "error": null}
+{"ts": "2027-01-02T05:14:47.862112+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_district", "ok": true, "rows": 48, "error": null}
+{"ts": "2027-01-02T05:14:47.862350+08:00", "source_id": "tmsf.transaction_dynamic", "dataset": "transaction_by_type", "ok": true, "rows": 8, "error": null}
+{"ts": "2027-01-02T05:14:48.015034+08:00", "source_id": "hangzhou.stats.monthly", "dataset": "*", "ok": true, "rows": 0, "error": null}
