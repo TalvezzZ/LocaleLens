@@ -1,0 +1,9 @@
+{
+  "source_id": "hangzhou.opendata",
+  "dataset": "platform_situation",
+  "url": "https://data.hangzhou.gov.cn/dop/openIndex/getPlatformSituation.action",
+  "fetched_at": "2027-01-01T14:10:44.745069+08:00",
+  "sha256": "cf0b78e4a62321a38614b22a6155ef507eb87c10c8890215ef25732cd6474003",
+  "bytes_raw": 238,
+  "bytes_gz": 182
+}

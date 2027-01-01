@@ -1,0 +1,9 @@
+{
+  "source_id": "hangzhou.opendata",
+  "dataset": "new_datasets",
+  "url": "https://data.hangzhou.gov.cn/dop/homePage/getNewData.action",
+  "fetched_at": "2027-01-01T14:10:44.745069+08:00",
+  "sha256": "99b2cda09075606748e549175fb7afe4666295a8ea573d661f447640bd5062b0",
+  "bytes_raw": 5726,
+  "bytes_gz": 926
+}
