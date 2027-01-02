@@ -1,0 +1,9 @@
+{
+  "source_id": "tmsf.cancel_contract",
+  "dataset": "cancel_contract",
+  "url": "https://tmsf.com/newhouse/transactionDynamic_cancel.htm?page=1",
+  "fetched_at": "2027-01-03T00:41:58.899872+08:00",
+  "sha256": "34afa0988aff062739b447eb730031e5d19eb63ee081c1c615a6d9895b153f4b",
+  "bytes_raw": 24371,
+  "bytes_gz": 6013
+}
